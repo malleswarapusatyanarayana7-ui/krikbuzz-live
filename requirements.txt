@@ -1,0 +1,6 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1
+httpx>=0.28,<1
+websockets>=14,<17
+psycopg2-binary>=2.9.10,<3
+redis>=5,<9
